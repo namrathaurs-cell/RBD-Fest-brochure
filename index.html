@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RBD Sports & Cultural Fest 2026</title>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@300;400;500;600;700;800;900&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+:root {
+  --red:#e8231a; --orange:#f5821f; --yellow:#f9c41e;
+  --green:#1a9e4e; --blue:#1654b0; --purple:#6929a8;
+  --navy:#0c1d52; --cream:#fdf8ef; --white:#ffffff;
+}
+body {
+  font-family:'Montserrat',sans-serif;
+  background:#ccc8be;
+  display:flex; justify-content:center;
+  padding:24px 12px 48px;
+}
+.poster {
+  width:800px; background:var(--cream);
+  box-shadow:0 20px 80px rgba(0,0,0,0.35);
+  overflow:hidden;
+}
+
+/* ── HERO ── */
+.hero { background:var(--cream); position:relative; text-align:center; overflow:hidden; }
+.rainbow-top { width:100%; height:230px; position:relative; overflow:hidden; }
+.rainbow-top svg { width:100%; height:100%; }
+.sil {
+  position:absolute; pointer-events:none;
+  filter:drop-shadow(0 2px 6px rgba(0,0,0,0.18));
+}
+.sl1{left:-4px;top:52px;font-size:72px;}
+.sl2{left:52px;top:128px;font-size:60px;}
+.sr1{right:-4px;top:46px;font-size:74px;}
+.sr2{right:54px;top:126px;font-size:62px;}
+.logo-block {
+  position:absolute; top:18px; left:50%; transform:translateX(-50%);
+  display:flex; flex-direction:column; align-items:center; gap:4px; z-index:10;
+}
+.logo-house{font-size:30px;}
+.logo-name{font-size:11px;font-weight:800;letter-spacing:.22em;color:var(--navy);text-transform:uppercase;}
+.titles-block { padding:0 40px; position:relative; z-index:2; margin-top:-8px; }
+.t-inter{font-size:15px;font-weight:800;color:var(--navy);letter-spacing:.18em;text-transform:uppercase;margin-bottom:2px;}
+.t-sports{font-family:'Bebas Neue',sans-serif;font-size:110px;line-height:.88;color:var(--blue);display:block;text-shadow:4px 4px 0 rgba(22,84,176,.14);letter-spacing:.02em;}
+.t-and{font-family:'Bebas Neue',sans-serif;font-size:74px;color:var(--orange);}
+.t-cultural{font-family:'Bebas Neue',sans-serif;font-size:110px;line-height:.88;color:var(--purple);display:block;text-shadow:4px 4px 0 rgba(105,41,168,.14);letter-spacing:.02em;}
+.t-fest{font-family:'Bebas Neue',sans-serif;font-size:82px;color:var(--green);letter-spacing:.05em;}
+.tagline-row{display:flex;align-items:center;justify-content:center;gap:0;margin:10px auto 0;width:fit-content;}
+.tpill{font-size:14px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:#fff;padding:6px 20px;border-radius:2px;}
+.tdot{width:8px;height:8px;border-radius:50%;margin:0 10px;}
+.dates-outer{margin:18px 36px 0;}
+.save-label{background:var(--navy);color:#fff;font-size:20px;font-weight:900;letter-spacing:.14em;text-transform:uppercase;padding:9px;text-align:center;border-radius:6px 6px 0 0;}
+.dates-row{display:grid;grid-template-columns:repeat(3,1fr);border:2.5px solid var(--navy);border-top:none;border-radius:0 0 6px 6px;background:#fff;}
+.date-cell{padding:13px 8px;text-align:center;border-right:2px solid var(--navy);}
+.date-cell:last-child{border-right:none;}
+.dc-d{display:block;font-size:16px;font-weight:800;margin-bottom:3px;}
+.dc-l{font-size:10.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#666;}
+.dc-d.r{color:var(--red);}
+.dc-d.g{color:var(--green);}
+.dc-d.b{color:var(--blue);}
+.venue-line{text-align:center;padding:11px 20px 0;font-size:14px;font-weight:700;color:var(--purple);}
+.venue-line span{color:#333;font-weight:600;}
+.rdiv{height:5px;background:linear-gradient(90deg,var(--red),var(--orange),var(--yellow),var(--green),var(--blue),var(--purple));}
+
+/* ── EVERYONE ── */
+.everyone-strip{margin:14px 24px;background:linear-gradient(135deg,var(--yellow) 0%,var(--orange) 100%);border-radius:10px;padding:18px 22px;display:flex;align-items:flex-start;gap:16px;}
+.ev-icon{font-size:36px;flex-shrink:0;margin-top:2px;}
+.ev-title{font-family:'Bebas Neue',sans-serif;font-size:28px;color:var(--navy);letter-spacing:.04em;line-height:1;margin-bottom:6px;}
+.ev-tagline{font-size:12px;font-weight:600;color:rgba(12,29,82,.75);margin-bottom:8px;}
+.ev-tags{display:flex;flex-wrap:wrap;gap:6px;}
+.ev-tag{background:rgba(255,255,255,.42);border:1.5px solid rgba(255,255,255,.7);border-radius:20px;font-size:11px;font-weight:700;color:var(--navy);padding:4px 12px;}
+
+/* ── SECTION HEADER ── */
+.sec-head{display:flex;align-items:center;justify-content:center;margin:22px 36px 18px;}
+.sec-pill{color:#fff;font-size:13px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;padding:8px 24px;border-radius:30px;position:relative;white-space:nowrap;}
+.sec-pill::before,.sec-pill::after{content:'';position:absolute;top:50%;height:2px;transform:translateY(-50%);}
+.sec-pill::before{right:100%;width:52px;}
+.sec-pill::after{left:100%;width:52px;}
+.sh-navy .sec-pill{background:var(--navy);}
+.sh-navy .sec-pill::before,.sh-navy .sec-pill::after{background:var(--navy);}
+.sh-purple .sec-pill{background:var(--purple);}
+.sh-purple .sec-pill::before,.sh-purple .sec-pill::after{background:var(--purple);}
+.sh-orange .sec-pill{background:var(--orange);}
+.sh-orange .sec-pill::before,.sh-orange .sec-pill::after{background:var(--orange);}
+.sh-green .sec-pill{background:var(--green);}
+.sh-green .sec-pill::before,.sh-green .sec-pill::after{background:var(--green);}
+
+/* ── SPORTS ── */
+.sports-block{padding:0 24px 16px;}
+.row5{display:grid;grid-template-columns:repeat(5,1fr);gap:8px 6px;margin-bottom:10px;}
+.row4{display:grid;grid-template-columns:repeat(4,1fr);gap:8px 6px;}
+.sitem{display:flex;flex-direction:column;align-items:center;gap:7px;text-align:center;}
+.sc{width:78px;height:78px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:33px;box-shadow:0 4px 14px rgba(0,0,0,.22);text-decoration:none;transition:transform .18s,box-shadow .18s;cursor:pointer;}
+.sc:hover{transform:scale(1.1) translateY(-2px);box-shadow:0 8px 20px rgba(0,0,0,.28);}
+.sc-b{background:var(--blue);}
+.sc-g{background:var(--green);}
+.sc-o{background:var(--orange);}
+.sc-n{background:var(--navy);}
+.sc-r{background:var(--red);}
+.sc-pk{background:#c9177e;}
+.sc-tl{background:#0a8a7c;}
+.sc-am{background:#b87200;}
+.sc-pu{background:var(--purple);}
+.sn{font-size:10.5px;font-weight:800;color:var(--navy);letter-spacing:.06em;text-transform:uppercase;line-height:1.3;}
+.sreg{font-size:10px;font-weight:700;color:#fff;padding:4px 13px;border-radius:20px;text-decoration:none;display:inline-block;transition:opacity .15s,transform .15s;border:none;cursor:pointer;}
+.sreg:hover{opacity:.85;transform:scale(1.05);}
+.sr-b{background:var(--blue);}
+.sr-g{background:var(--green);}
+.sr-o{background:var(--orange);}
+.sr-n{background:var(--navy);}
+.sr-r{background:var(--red);}
+.sr-pk{background:#c9177e;}
+.sr-tl{background:#0a8a7c;}
+.sr-am{background:#b87200;}
+.sr-pu{background:var(--purple);}
+
+/* ── CULTURAL ── */
+.cultural-block{padding:0 24px 16px;}
+.cult-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;}
+.cult-card{background:#fff;border-radius:10px;border:2px solid #eee;padding:16px 10px 14px;display:flex;flex-direction:column;align-items:center;gap:7px;text-align:center;transition:transform .2s;}
+.cult-card:hover{transform:translateY(-3px);}
+.cult-card.bc-r{border-top:4px solid var(--red);}
+.cult-card.bc-pu{border-top:4px solid var(--purple);}
+.cult-card.bc-o{border-top:4px solid var(--orange);}
+.cult-card.bc-g{border-top:4px solid var(--green);}
+.cult-ico{width:58px;height:58px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:26px;}
+.cult-name{font-size:12px;font-weight:800;color:var(--navy);text-transform:uppercase;letter-spacing:.06em;}
+.cult-sub{font-size:10.5px;color:#888;font-weight:500;line-height:1.45;}
+.cult-reg{font-size:10px;font-weight:700;color:#fff;padding:4px 13px;border-radius:20px;text-decoration:none;display:inline-block;transition:opacity .15s;}
+.cult-reg:hover{opacity:.82;}
+
+/* ── TROPHY ── */
+.trophy-section{margin:8px 24px 14px;background:var(--navy);border-radius:12px;padding:28px 28px;position:relative;overflow:hidden;display:flex;gap:22px;align-items:flex-start;}
+.trophy-section::before{content:'';position:absolute;top:-60px;right:-60px;width:240px;height:240px;background:radial-gradient(circle,rgba(249,196,30,.2) 0%,transparent 68%);}
+.trophy-section::after{content:'';position:absolute;bottom:-30px;left:80px;width:160px;height:160px;background:radial-gradient(circle,rgba(245,130,31,.12) 0%,transparent 68%);}
+.trophy-icon{font-size:80px;flex-shrink:0;position:relative;z-index:2;line-height:1;margin-top:4px;}
+.trophy-body{position:relative;z-index:2;flex:1;}
+.trophy-eyebrow{font-size:10px;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:var(--yellow);margin-bottom:8px;display:flex;align-items:center;gap:8px;}
+.trophy-eyebrow::after{content:'';flex:1;height:1px;background:var(--yellow);opacity:.35;}
+.trophy-title{font-family:'Bebas Neue',sans-serif;font-size:46px;line-height:.95;color:#fff;letter-spacing:.04em;margin-bottom:10px;}
+.trophy-title span{color:var(--yellow);}
+.trophy-desc{font-size:12.5px;color:rgba(255,255,255,.7);line-height:1.7;font-weight:400;}
+.trophy-tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:14px;}
+.ttag{background:rgba(249,196,30,.14);border:1px solid rgba(249,196,30,.32);color:var(--yellow);font-size:10.5px;font-weight:700;padding:4px 13px;border-radius:20px;letter-spacing:.05em;text-transform:uppercase;}
+
+/* ── POP-UP MARKET ── */
+.market-section{margin:0 24px 14px;background:linear-gradient(140deg,#1a3570 0%,var(--navy) 55%,#3a1468 100%);border-radius:12px;padding:26px 28px;position:relative;overflow:hidden;}
+.market-section::before{content:'';position:absolute;top:-60px;right:-60px;width:240px;height:240px;background:radial-gradient(circle,rgba(249,196,30,.15) 0%,transparent 68%);}
+.mkt-badge{display:inline-block;background:var(--yellow);color:var(--navy);font-size:10px;font-weight:900;letter-spacing:.16em;text-transform:uppercase;padding:5px 14px;border-radius:3px;margin-bottom:10px;}
+.mkt-title{font-family:'Bebas Neue',sans-serif;font-size:48px;color:#fff;line-height:.92;letter-spacing:.03em;margin-bottom:8px;}
+.mkt-title span{color:var(--yellow);}
+.mkt-desc{font-size:12.5px;color:rgba(255,255,255,.68);line-height:1.65;font-weight:400;margin-bottom:16px;max-width:540px;}
+.mkt-cats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;}
+.mkt-cat{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.15);border-radius:8px;padding:14px 12px;text-align:center;}
+.mkt-cat-icon{font-size:22px;margin-bottom:6px;}
+.mkt-cat-title{font-size:11.5px;font-weight:800;color:var(--yellow);text-transform:uppercase;letter-spacing:.09em;margin-bottom:4px;}
+.mkt-cat-desc{font-size:11px;color:rgba(255,255,255,.58);line-height:1.5;}
+
+/* ── WHATSAPP ── */
+.wa-section{margin:0 24px 14px;background:#fff;border:3px solid #25d366;border-radius:12px;padding:22px 24px;display:flex;align-items:flex-start;gap:18px;}
+.wa-icon-big{font-size:44px;flex-shrink:0;margin-top:2px;}
+.wa-body{flex:1;}
+.wa-title{font-size:15px;font-weight:800;color:var(--navy);margin-bottom:5px;}
+.wa-subtitle{font-size:12px;color:#555;line-height:1.65;font-weight:400;margin-bottom:10px;}
+.wa-upcoming{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:14px;}
+.wa-tag{background:#f0fdf4;border:1.5px solid #86efac;color:#166534;font-size:10.5px;font-weight:700;padding:4px 12px;border-radius:20px;}
+.wa-tag.new{background:#fef9c3;border-color:#fde047;color:#854d0e;}
+.wa-btn{display:inline-block;background:#25d366;color:#fff;font-family:'Montserrat',sans-serif;font-size:12px;font-weight:800;letter-spacing:.07em;text-transform:uppercase;padding:11px 22px;border-radius:30px;text-decoration:none;border:none;cursor:pointer;transition:background .18s,transform .18s;}
+.wa-btn:hover{background:#1aab52;transform:scale(1.04);}
+
+/* ── RULES ── */
+.rules-section{margin:0 24px 14px;background:#fff8ee;border:2px solid #ffe0b2;border-radius:12px;padding:20px 20px;}
+.rules-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;}
+.rule-card{display:flex;align-items:flex-start;gap:12px;background:#fff;border-radius:8px;padding:13px 14px;border:1.5px solid #ffe0b2;}
+.rule-em{width:34px;height:34px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:17px;flex-shrink:0;}
+.rule-title{font-size:12px;font-weight:800;color:var(--navy);margin-bottom:3px;text-transform:uppercase;letter-spacing:.05em;}
+.rule-desc{font-size:11px;color:#666;line-height:1.55;font-weight:400;}
+
+/* ── PRIZES ── */
+.prizes-section{margin:0 24px 14px;background:linear-gradient(135deg,var(--yellow) 0%,var(--orange) 100%);border-radius:12px;padding:20px 24px;display:flex;align-items:center;gap:18px;}
+.prizes-icon{font-size:48px;flex-shrink:0;}
+.prizes-title{font-family:'Bebas Neue',sans-serif;font-size:26px;color:var(--navy);letter-spacing:.04em;margin-bottom:4px;}
+.prizes-desc{font-size:12px;color:rgba(12,29,82,.78);font-weight:500;line-height:1.55;}
+
+/* ── FOOTER ── */
+.footer{background:var(--navy);padding:22px 40px 24px;text-align:center;position:relative;overflow:hidden;}
+.footer::after{content:'';position:absolute;bottom:0;left:0;right:0;height:5px;background:linear-gradient(90deg,var(--red),var(--orange),var(--yellow),var(--green),var(--blue),var(--purple));}
+.footer-quote{font-family:'Dancing Script',cursive;font-size:28px;color:#fff;margin-bottom:6px;}
+.footer-sub{font-size:10.5px;font-weight:700;color:rgba(255,255,255,.38);letter-spacing:.18em;text-transform:uppercase;}
+</style>
+</head>
+<body>
+
+
+
+<div class="poster">
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="rainbow-top">
+      <svg viewBox="0 0 800 230" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice">
+        <path d="M-60,230 Q400,-168 860,230" stroke="#e8231a" stroke-width="24" fill="none"/>
+        <path d="M-60,230 Q400,-133 860,230" stroke="#f5821f" stroke-width="24" fill="none"/>
+        <path d="M-60,230 Q400,-98  860,230" stroke="#f9c41e" stroke-width="24" fill="none"/>
+        <path d="M-60,230 Q400,-63  860,230" stroke="#1a9e4e" stroke-width="24" fill="none"/>
+        <path d="M-60,230 Q400,-28  860,230" stroke="#1654b0" stroke-width="24" fill="none"/>
+        <path d="M-60,230 Q400,7    860,230" stroke="#6929a8" stroke-width="24" fill="none"/>
+      </svg>
+      <div class="logo-block">
+        <div class="logo-house">🏠</div>
+        <div class="logo-name">Rainbow Drive Layout</div>
+      </div>
+      <div class="sil sl1">🏸</div>
+      <div class="sil sl2">🏓</div>
+      <div class="sil sr1">🏏</div>
+      <div class="sil sr2">⚽</div>
+    </div>
+
+    <div class="titles-block">
+      <div class="t-inter">Inter-Community</div>
+      <span class="t-sports">Sports</span>
+      <div><span class="t-and">&amp;</span></div>
+      <span class="t-cultural">Cultural</span>
+      <div><span class="t-fest">Fest 2026</span></div>
+      <div class="tagline-row">
+        <span class="tpill" style="background:var(--red);">Compete</span>
+        <span class="tdot" style="background:var(--orange);"></span>
+        <span class="tpill" style="background:var(--green);">Connect</span>
+        <span class="tdot" style="background:var(--blue);"></span>
+        <span class="tpill" style="background:var(--purple);">Celebrate</span>
+      </div>
+    </div>
+
+    <div class="dates-outer">
+      <div class="save-label">🗓 Save the Date!</div>
+      <div class="dates-row">
+        <div class="date-cell">
+          <span class="dc-d r">May 29, 2026</span>
+          <span class="dc-l">Evening Kick-off · 5:30–8:30 PM</span>
+        </div>
+        <div class="date-cell">
+          <span class="dc-d g">May 30, 2026</span>
+          <span class="dc-l">Full Day · 7 AM – 9 PM</span>
+        </div>
+        <div class="date-cell">
+          <span class="dc-d b">May 31, 2026</span>
+          <span class="dc-l">Full Day · 7 AM – 9 PM</span>
+        </div>
+      </div>
+    </div>
+    <div class="venue-line">
+      📍 <strong>Venue:</strong>
+      <span>Clubhouse, Rainbow Drive Layout</span>
+    </div>
+  </div>
+
+  <div class="rdiv"></div>
+
+  <!-- FOR EVERY AGE -->
+  <div class="everyone-strip">
+    <div class="ev-icon">🌟</div>
+    <div>
+      <div class="ev-title">Something for Every Age Group!</div>
+      <div class="ev-tagline">From little ones to veterans — everyone has a place to shine at RBD Fest 2026.</div>
+      <div class="ev-tags">
+        <span class="ev-tag">👶 Kids (Under 8) — Fancy Dress</span>
+        <span class="ev-tag">🧒 U14 — Basketball</span>
+        <span class="ev-tag">🧑 U16 — Badminton, TT, Cricket, Football</span>
+        <span class="ev-tag">🏃 Adults — All Open Categories</span>
+        <span class="ev-tag">👴 Veterans 50+ — Badminton & TT Doubles</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="rdiv"></div>
+
+  <!-- SPORTS -->
+  <div class="sec-head sh-navy">
+    <div class="sec-pill">🏆 Sports Events</div>
+  </div>
+
+  <div class="sports-block">
+    <div class="row5">
+      <div class="sitem">
+        <a class="sc sc-b" href="https://forms.gle/q7Ph7oPqG6hCP7cB9" target="_blank">🏸</a>
+        <div class="sn">Badminton</div>
+        <a class="sreg sr-b" href="https://forms.gle/q7Ph7oPqG6hCP7cB9" target="_blank">Register →</a>
+      </div>
+      <div class="sitem">
+        <a class="sc sc-g" href="https://forms.gle/wrndReX7aaiPX6Cf6" target="_blank">🏓</a>
+        <div class="sn">Table Tennis</div>
+        <a class="sreg sr-g" href="https://forms.gle/wrndReX7aaiPX6Cf6" target="_blank">Register →</a>
+      </div>
+      <div class="sitem">
+        <a class="sc sc-o" href="https://forms.gle/kP3mdesuYHDGie5t5" target="_blank">🏀</a>
+        <div class="sn">Basketball 3×3</div>
+        <a class="sreg sr-o" href="https://forms.gle/kP3mdesuYHDGie5t5" target="_blank">Register →</a>
+      </div>
+      <div class="sitem">
+        <a class="sc sc-n" href="https://forms.gle/M3woTB6Hjh8ytboY6" target="_blank">🏏</a>
+        <div class="sn">Cricket (7s)</div>
+        <a class="sreg sr-n" href="https://forms.gle/M3woTB6Hjh8ytboY6" target="_blank">Register →</a>
+      </div>
+      <div class="sitem">
+        <a class="sc sc-r" href="https://forms.gle/JUqxURvL6p9aBb2q6" target="_blank">⚽</a>
+        <div class="sn">Football (7s)</div>
+        <a class="sreg sr-r" href="https://forms.gle/JUqxURvL6p9aBb2q6" target="_blank">Register →</a>
+      </div>
+    </div>
+    <div class="row4">
+      <div class="sitem">
+        <a class="sc sc-pk" href="https://forms.gle/TsvgzepXMut9ZG7ZA" target="_blank">🏐</a>
+        <div class="sn">Throwball</div>
+        <a class="sreg sr-pk" href="https://forms.gle/TsvgzepXMut9ZG7ZA" target="_blank">Register →</a>
+      </div>
+      <div class="sitem">
+        <a class="sc sc-tl" href="https://forms.gle/oWJ8kdSTpgt62dpW8" target="_blank">♟</a>
+        <div class="sn">Chess</div>
+        <a class="sreg sr-tl" href="https://forms.gle/oWJ8kdSTpgt62dpW8" target="_blank">Register →</a>
+      </div>
+      <div class="sitem">
+        <a class="sc sc-am" href="https://forms.gle/QrCrKTtUtA9oZmEH6" target="_blank">🎯</a>
+        <div class="sn">Carrom</div>
+        <a class="sreg sr-am" href="https://forms.gle/QrCrKTtUtA9oZmEH6" target="_blank">Register →</a>
+      </div>
+      <div class="sitem">
+        <a class="sc sc-pu" href="https://forms.gle/7Di78R56UAy88fGKA" target="_blank">🎭</a>
+        <div class="sn">Cultural Events</div>
+        <a class="sreg sr-pu" href="https://forms.gle/7Di78R56UAy88fGKA" target="_blank">Register →</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="rdiv"></div>
+
+  <!-- CULTURAL SHOWCASES -->
+  <div class="sec-head sh-purple">
+    <div class="sec-pill">🎭 Cultural Showcases</div>
+  </div>
+
+  <div class="cultural-block">
+    <div class="cult-grid">
+      <div class="cult-card bc-r">
+        <div class="cult-ico" style="background:#fde8e8;">💃</div>
+        <div class="cult-name">Dance</div>
+        <div class="cult-sub">Solo (3 min) & Group (5 min)<br>Any style welcome</div>
+        <a class="cult-reg" style="background:var(--red);" href="https://forms.gle/7Di78R56UAy88fGKA" target="_blank">Register →</a>
+      </div>
+      <div class="cult-card bc-pu">
+        <div class="cult-ico" style="background:#ede8f7;">🎵</div>
+        <div class="cult-name">Music</div>
+        <div class="cult-sub">Solo & Group<br>Any instrument or singing</div>
+        <a class="cult-reg" style="background:var(--purple);" href="https://forms.gle/7Di78R56UAy88fGKA" target="_blank">Register →</a>
+      </div>
+      <div class="cult-card bc-o">
+        <div class="cult-ico" style="background:#fef0e0;">🎪</div>
+        <div class="cult-name">Fancy Dress</div>
+        <div class="cult-sub">Kids under 8 years<br>Dress up & shine!</div>
+        <a class="cult-reg" style="background:var(--orange);" href="https://forms.gle/7Di78R56UAy88fGKA" target="_blank">Register →</a>
+      </div>
+      <div class="cult-card bc-g">
+        <div class="cult-ico" style="background:#e4f5ea;">🎲</div>
+        <div class="cult-name">Tambola</div>
+        <div class="cult-sub">Classic housie<br>All ages welcome</div>
+        <a class="cult-reg" style="background:var(--green);" href="https://forms.gle/KGozCa6ACbPzn7oq5" target="_blank">Register →</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="rdiv"></div>
+
+  <!-- ROLLING TROPHY -->
+  <div class="trophy-section">
+    <div class="trophy-icon">🏆</div>
+    <div class="trophy-body">
+      <div class="trophy-eyebrow">The Ultimate Prize at RBD Fest</div>
+      <div class="trophy-title">The <span>Rolling<br>Championship Trophy</span></div>
+      <div class="trophy-desc">This isn't just a trophy — it's a legacy. The Rolling Championship Trophy passes from community to community, earned by the boldest and the best. Win it this year and your community's name becomes part of RBD history forever. Defend it next year, or watch another community rise. The stakes are real. The glory is yours to claim.</div>
+      <div class="trophy-tags">
+        <span class="ttag">🥇 Winners Recognised</span>
+        <span class="ttag">🥈 Runners-Up Awarded</span>
+        <span class="ttag">📅 Prize Ceremony · 5 PM · Day 2</span>
+        <span class="ttag">🏅 Across All Sports</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- POP-UP MARKET -->
+  <div class="market-section">
+    <div class="mkt-badge">✦ Curated · 30+ Vendors · Weekend Pop-Up</div>
+    <div class="mkt-title">The <span>Pop-Up<br>Marketplace</span></div>
+    <div class="mkt-desc">A handpicked flea market experience — boutique finds, artisan goods, home-chef eats & lifestyle brands. Stroll, discover, and support 30+ curated community stalls across the weekend.</div>
+    <div class="mkt-cats">
+      <div class="mkt-cat">
+        <div class="mkt-cat-icon">🍜</div>
+        <div class="mkt-cat-title">Food Court</div>
+        <div class="mkt-cat-desc">Home chefs, signature dishes, snacks & beverages</div>
+      </div>
+      <div class="mkt-cat">
+        <div class="mkt-cat-icon">🎨</div>
+        <div class="mkt-cat-title">Artisan Bazaar</div>
+        <div class="mkt-cat-desc">Handcrafted goods, art, pottery & home décor</div>
+      </div>
+      <div class="mkt-cat">
+        <div class="mkt-cat-icon">🛍️</div>
+        <div class="mkt-cat-title">Boutique Finds</div>
+        <div class="mkt-cat-desc">Fashion, wellness, home businesses & lifestyle</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- WHATSAPP / COMING SOON -->
+  <div class="wa-section">
+    <div class="wa-icon-big">💬</div>
+    <div class="wa-body">
+      <div class="wa-title">🌟 More Exciting Experiences Are Being Planned — Stay in the Loop!</div>
+      <div class="wa-subtitle">We're adding new events to the schedule. Detailed timings will be shared closer to the date on the WhatsApp community. Join now so you don't miss a thing.</div>
+      <div class="wa-upcoming">
+        <span class="wa-tag new">🎙️ Talk Shows</span>
+        <span class="wa-tag new">🏺 Pottery Sessions</span>
+        <span class="wa-tag new">🎤 Open Mic</span>
+        <span class="wa-tag new">🎨 Art Workshops</span>
+        <span class="wa-tag new">+ More Surprises Coming!</span>
+      </div>
+      <a class="wa-btn" href="https://chat.whatsapp.com/IJtVCPBVgkAJqEQxWOidKE" id="wa-link" target="_blank">👉 Join the WhatsApp Community</a>
+    </div>
+  </div>
+
+  <!-- RULES -->
+  <div class="sec-head sh-orange" style="margin-top:14px;">
+    <div class="sec-pill">📋 A Few Things to Keep in Mind</div>
+  </div>
+
+  <div class="rules-section">
+    <div class="rules-grid">
+      <div class="rule-card">
+        <div class="rule-em" style="background:#dbeafe;">⏰</div>
+        <div>
+          <div class="rule-title">Be There on Time</div>
+          <div class="rule-desc">We'd love everyone to arrive 15 minutes before their match — it keeps energy high and the schedule running smoothly for all participants.</div>
+        </div>
+      </div>
+      <div class="rule-card">
+        <div class="rule-em" style="background:#dcfce7;">🤝</div>
+        <div>
+          <div class="rule-title">Play with Spirit</div>
+          <div class="rule-desc">Great sportsmanship is what makes this fest special. Compete hard, cheer loud, and always respect fellow players, referees, and volunteers.</div>
+        </div>
+      </div>
+      <div class="rule-card">
+        <div class="rule-em" style="background:#fef9c3;">🎽</div>
+        <div>
+          <div class="rule-title">Bring Your Gear</div>
+          <div class="rule-desc">Please carry your own racquets, bats, and sports shoes. We've got match balls and shuttles covered — you just bring the game!</div>
+        </div>
+      </div>
+      <div class="rule-card">
+        <div class="rule-em" style="background:#fce7f3;">🧑‍⚖️</div>
+        <div>
+          <div class="rule-title">Referee's Call is Final</div>
+          <div class="rule-desc">All decisions by referees, umpires, and the jury are final and binding — it keeps the game fair and enjoyable for everyone.</div>
+        </div>
+      </div>
+      <div class="rule-card">
+        <div class="rule-em" style="background:#ede9fe;">🍱</div>
+        <div>
+          <div class="rule-title">Snack Box on Us!</div>
+          <div class="rule-desc">Every registered participant receives a complimentary snack box. Pick yours up from the registration counter when you arrive.</div>
+        </div>
+      </div>
+      <div class="rule-card">
+        <div class="rule-em" style="background:#ffedd5;">🏥</div>
+        <div>
+          <div class="rule-title">Safety First, Always</div>
+          <div class="rule-desc">First aid is available on-site. Please report any injury immediately to our volunteers — your well-being is our top priority.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- PRIZES -->
+  <div class="prizes-section">
+    <div class="prizes-icon">🥇</div>
+    <div>
+      <div class="prizes-title">Winners & Runners-Up Recognised Across All Sports</div>
+      <div class="prizes-desc">Every sport has prizes for both Winners and Runners-up. Compete hard, earn your glory. Prize distribution ceremony at 5:00 PM on Day 2.</div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <div class="footer">
+    <div class="footer-quote">"One Community. Many Talents. Endless Memories."</div>
+    <div class="footer-sub">Rainbow Drive Layout · Bengaluru · 2026</div>
+  </div>
+
+</div>
+
+
+
+</body>
+</html>
